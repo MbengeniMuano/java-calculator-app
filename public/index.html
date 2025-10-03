@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dark Minimal Calculator</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="calc">
+        <div class="display" id="display" aria-live="polite">0</div>
+        <div class="keys">
+          <button data-action="clear" class="key muted">AC</button>
+          <button data-action="toggle-sign" class="key muted">±</button>
+          <button data-action="percent" class="key muted">%</button>
+          <button data-action="op" data-op="/" class="key accent">÷</button>
+
+          <button data-action="digit" data-digit="7" class="key">7</button>
+          <button data-action="digit" data-digit="8" class="key">8</button>
+          <button data-action="digit" data-digit="9" class="key">9</button>
+          <button data-action="op" data-op="*" class="key accent">×</button>
+
+          <button data-action="digit" data-digit="4" class="key">4</button>
+          <button data-action="digit" data-digit="5" class="key">5</button>
+          <button data-action="digit" data-digit="6" class="key">6</button>
+          <button data-action="op" data-op="-" class="key accent">−</button>
+
+          <button data-action="digit" data-digit="1" class="key">1</button>
+          <button data-action="digit" data-digit="2" class="key">2</button>
+          <button data-action="digit" data-digit="3" class="key">3</button>
+          <button data-action="op" data-op="+" class="key accent">+</button>
+
+          <button data-action="digit" data-digit="0" class="key zero">0</button>
+          <button data-action="dot" class="key">.</button>
+          <button data-action="equals" class="key accent">=</button>
+        </div>
+      </div>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+  </html>
