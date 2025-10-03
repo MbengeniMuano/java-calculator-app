@@ -73,3 +73,6 @@ out/                 # Compiled classes (generated)
 
 ## Contributing
 Issues and pull requests are welcome. For larger changes, please open an issue to discuss your proposal first.
+
+## License
+Licensed under the MIT License. See `LICENSE` for details.
